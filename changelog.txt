@@ -1,0 +1,14 @@
+0.2.1
+- Shots that weapons drop from the sky, such as Meteor Staff and Daedalus Stormbow, now fall through the border.
+- New icon.
+
+0.2.0
+- Type /addborder in chat to add the border to an existing world. Single player only. It explains what gets overwritten and asks you to confirm.
+
+0.1.1
+- Fallen stars pass through the border, so they are as common as in normal worlds.
+- Loot that drops in or past the border now appears at the nearest open spot inside.
+- If you remove the mod, tModLoader's purgeunloaded command now turns the border into blue dungeon brick and glass.
+
+0.1.0
+- First version. New worlds are enclosed in bedrock and glass.

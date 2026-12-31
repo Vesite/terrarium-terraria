@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>TerrariumTerraria</AssemblyName>
+    <TargetFramework>net8.0</TargetFramework>
+    <DefaultItemExcludes>$(DefaultItemExcludes);.local/**;.vs/**</DefaultItemExcludes>
+    <!-- tModLoader names a mod after its folder, so only package from a folder called TerrariumTerraria. -->
+    <BuildMod Condition="'$(BuildMod)' == '' and '$([System.IO.Path]::GetFileName($(MSBuildProjectDirectory)))' != 'TerrariumTerraria'">false</BuildMod>
+    <TmlInstallDir Condition="'$(TmlInstallDir)' == ''">$(MSBuildProgramFiles32)\Steam\steamapps\common\tModLoader</TmlInstallDir>
+  </PropertyGroup>
+  <Import Project="$(TmlInstallDir)\tMLMod.targets" Condition="Exists('$(TmlInstallDir)\tMLMod.targets')" />
+  <Target Name="FindTmlInstallation" BeforeTargets="PrepareForBuild" Condition="!Exists('$(TmlInstallDir)\tMLMod.targets')">
+    <Error Text="Set TmlInstallDir to the directory containing tMLMod.targets." />
+  </Target>
+</Project>

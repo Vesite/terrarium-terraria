@@ -1,0 +1,13 @@
+Tiles: {
+	TerrariumBedrock.MapEntry: Terrarium Bedrock
+	TerrariumGlass.MapEntry: Terrarium Glass
+}
+
+Commands.AddBorder: {
+	Description: Adds the terrarium border to a world made without it
+	SinglePlayerOnly: The border can only be added in single player. Open this world in single player first.
+	AlreadyEnclosed: This world already has a border.
+	Warning: This permanently replaces the outermost visible row of blocks on all four sides of this world, and everything hidden beyond it. Chests in the way are moved inside with their contents. Other furniture in the way drops as items. It cannot be undone, so back up the world first.
+	HowToConfirm: To add the border, type /addborder confirm
+	Done: The border has been added. It is kept when the world saves.
+}
