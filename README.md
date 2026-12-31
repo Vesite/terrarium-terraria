@@ -1,20 +1,29 @@
 # Terrarium Terraria
 
-A tModLoader mod by Vesite that seals worlds inside a terrarium. Bedrock covers the floor and rises to two blocks above each ocean. Clear glass covers the rest of the sides and the ceiling. You see exactly one tile of border where the world ends.
+A tModLoader mod for Terraria
 
-- The border cannot be mined, blown up, painted, coated, actuated, replaced, or infected. Torches, ropes, platforms, and furniture can be attached to it.
-- Players cannot cross it. Bosses can, as usual.
-- Worlds created while the mod is enabled get a border. Existing worlds change only if you use the command below.
-- Everyone in a multiplayer game needs the mod.
+This mod adds a real border to the world. An unbreakable border around the world made of black bedrock in the underground and clear glass above the surface.
 
-Keep the mod enabled for worlds made with it. Without it, tModLoader shows the border as solid unloaded tiles, and turning the mod back on restores it. To remove the mod for good, open the world in single player without it and run `/purgeunloaded -t -p TerrariumTerraria` in chat. That permanently turns the border into blue dungeon brick and glass. Back up the world first.
+Normal worlds have an invisible border, and real blocks outside of this bordar that are only possible to break with explosives. These inaccessible blocks can also be corrupted and spread corruption. Many players find the invisible inaccessible part of the world unsatisfying.
 
-## Adding the border to an existing world
+New worlds generate the border automatically. You can add the border to existing worlds using the "/addborder" command.
 
-Open the world in single player and type `/addborder` in chat. It explains what will happen and changes nothing. Type `/addborder confirm` to go ahead.
+### Features & Perks
+No more invisible walls. The edge of the world (and outside) is a unbreakable wall.
+The border is a one block thick on all sides.
+Enemies don't spawn outside it.
+Boss loot that drops in or past the border is moved inside.
+Fallen stars and sky weapons like Star Wrath and Daedalus Stormbow can pass through the glass.
+No hidden Corruption, Crimson or Hallow outside your view, so it can't keep the Dryad from calling your world pure.
+No added settings, items or recipes.
 
-This permanently replaces the outermost visible row of blocks on all four sides, and everything hidden beyond it. Chests in the way are moved inside with their contents. Other furniture in the way drops as items. Back up the world first. For a multiplayer world, run the command in single player before hosting it.
+### Existing worlds
+Your old worlds are not changed on their own. To add the border to an existing world:
+Back up the world. This can't be undone.
+Open it in single player and type /addborder in chat to read the warning.
+Type /addborder confirm.
+This replaces the outermost visible blocks on every side, and everything hidden beyond them.
 
-## Building
-
-tModLoader names a mod after its folder, so the files must be in `ModSources/TerrariumTerraria`. Copy the repository there and build it from the in-game Mod Sources menu.
+### Good to know
+If you turn the mod off, the border becomes placeholder blocks until you turn it back on.
+Mods that change world generation near the edges may conflict with the border. The mod is made to add the border at the end of world generation, but this can still cause conflicts with other mods in rare cases.
