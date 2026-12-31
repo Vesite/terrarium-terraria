@@ -1,0 +1,5 @@
+Adds a real border to the world. An unbreakable border made of a black bedrock along the bottom and sides and clear glass above the surface.
+
+Removes any invisible walls or blocks outside your view.
+
+New worlds generate the border automatically. You can add the border to existing worlds using the "/addborder" command.

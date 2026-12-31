@@ -1,3 +1,6 @@
+0.2.2
+- Updated the description.
+
 0.2.1
 - Shots that weapons drop from the sky, such as Meteor Staff and Daedalus Stormbow, now fall through the border.
 - New icon.
