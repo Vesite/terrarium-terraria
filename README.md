@@ -9,19 +9,19 @@ Normal worlds have an invisible border, and real blocks outside of this bordar t
 New worlds generate the border automatically. You can add the border to existing worlds using the "/addborder" command.
 
 ### Features & Perks
-No more invisible walls. The edge of the world (and outside) is a unbreakable wall.
-The border is a one block thick on all sides.
-Enemies don't spawn outside it.
-Boss loot that drops in or past the border is moved inside.
-Fallen stars and sky weapons like Star Wrath and Daedalus Stormbow can pass through the glass.
-No hidden Corruption, Crimson or Hallow outside your view, so it can't keep the Dryad from calling your world pure.
-No added settings, items or recipes.
+- No more invisible walls. The edge of the world (and outside) is a unbreakable wall.
+- The border is a one block thick on all sides.
+- Enemies don't spawn outside it.
+- Boss loot that drops in or past the border is moved inside.
+- Fallen stars and sky weapons like Star Wrath and Daedalus Stormbow can pass through the glass.
+- No hidden Corruption, Crimson or Hallow outside your view, so it can't keep the Dryad from calling your world pure.
+- No added settings, items or recipes.
 
 ### Existing worlds
 Your old worlds are not changed on their own. To add the border to an existing world:
-Back up the world. This can't be undone.
-Open it in single player and type /addborder in chat to read the warning.
-Type /addborder confirm.
+- Back up the world. This can't be undone.
+- Open it in single player and type /addborder in chat to read the warning.
+- Type /addborder confirm.
 This replaces the outermost visible blocks on every side, and everything hidden beyond them.
 
 ### Good to know
