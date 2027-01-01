@@ -17,6 +17,17 @@ New worlds generate the border automatically. You can add the border to existing
 - No hidden Corruption, Crimson or Hallow outside your view, so it can't keep the Dryad from calling your world pure.
 - No added settings, items or recipes.
 
+### Screenshots
+
+<p>
+  <a href="screenshots/workshop-1.jpeg"><img src="screenshots/workshop-1.jpeg" width="49%" alt="The border beside a glowing mushroom cave"></a>
+  <a href="screenshots/workshop-2.jpeg"><img src="screenshots/workshop-2.jpeg" width="49%" alt="Bedrock beneath a lava pool"></a>
+</p>
+<p>
+  <a href="screenshots/workshop-3.jpeg"><img src="screenshots/workshop-3.jpeg" width="49%" alt="The glass wall at the edge of the ocean"></a>
+  <a href="screenshots/workshop-4.jpeg"><img src="screenshots/workshop-4.jpeg" width="49%" alt="The glass ceiling above a player in space"></a>
+</p>
+
 ### Existing worlds
 Your old worlds are not changed on their own. To add the border to an existing world:
 - Back up the world. This can't be undone.

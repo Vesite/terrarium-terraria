@@ -1,7 +1,6 @@
-
 This mod adds a real border to the world. An unbreakable border around the world made of black bedrock in the underground and clear glass above the surface.
 
-Normal worlds have an invisible border, and real blocks outside of this bordar that are only possible to break with explosives. These inaccessible blocks can also be corrupted and spread corruption. Many players find the invisible inaccessible part of the world unsatisfying. 
+Normal worlds have an invisible border, and real blocks outside of this border that are only possible to break with explosives. These inaccessible blocks can also be corrupted and spread corruption. Many players find the invisible inaccessible part of the world unsatisfying.
 
 New worlds generate the border automatically. You can add the border to existing worlds using the "/addborder" command.
 
@@ -31,4 +30,4 @@ This replaces the outermost visible blocks on every side, and everything hidden 
 [*]Mods that change world generation near the edges may conflict with the border. The mod is made to add the border at the end of world generation, but this can still cause conflicts with other mods in rare cases.
 [/list]
 
-Found a bug? Leave a comment or message me on Discord (vesite) with additional information. NOTE: I want to keep this mod small and simple, so I probably won't add special fixes for conflicts for specific mods.
+GitHub Repository: https://github.com/Vesite/terrarium-terraria

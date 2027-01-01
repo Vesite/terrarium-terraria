@@ -2,4 +2,4 @@ displayName = Terrarium Terraria (World Border Fix)
 author = Vesite
 version = 0.2.2
 side = Both
-buildIgnore = .local/*, .vs/*, bin/*, obj/*, .git/*, .gitignore, .gitattributes, AGENTS.md, README.md, *.csproj
+buildIgnore = screenshots/*, .local/*, .vs/*, bin/*, obj/*, .git/*, .gitignore, .gitattributes, AGENTS.md, README.md, *.csproj
