@@ -1,13 +1,15 @@
 This mod adds a real border to the world. An unbreakable border around the world made of black bedrock in the underground and clear glass above the surface.
 
-Normal worlds have an invisible border, and real blocks outside of this border that are only possible to break with explosives. These inaccessible blocks can also be corrupted and spread corruption. Many players find the invisible inaccessible part of the world unsatisfying.
+Normal (un-modded) Terraria worlds have an invisible wall at the border, and real blocks outside of this border that are only possible to break with explosives. These inaccessible blocks can also be corrupted and spread corruption. Many players find the invisible inaccessible part of the world unsatisfying.
+
+With this mod enemy spawn rates near the bedrock border can vary compared to without the mod, but across the whole world they stay about the same on average.
 
 New worlds generate the border automatically. You can add the border to existing worlds using the "/addborder" command.
 
 [h1]Features & Perks[/h1]
 [list]
-[*]No more invisible walls. The edge of the world (and outside) is a unbreakable wall.
-[*]The border is a one block thick on all sides.
+[*]No more invisible walls. The edge of the world (and outside) is an unbreakable wall.
+[*]The border looks one block thick on all sides.
 [*]Enemies don't spawn outside it.
 [*]Boss loot that drops in or past the border is moved inside.
 [*]Fallen stars and sky weapons like Star Wrath and Daedalus Stormbow can pass through the glass.
